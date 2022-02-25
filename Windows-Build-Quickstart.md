@@ -3,8 +3,16 @@ This is a guide to quickly setup the C++ Bare Server on Windows.
 # Requisites
 
 - [vcpkg](https://vcpkg.io/en/getting-started.html)
-
 - [CMake](https://cmake.org/download/)
+- [Visual Studio 2019/2022](https://visualstudio.microsoft.com/vs/)
+
+## Visual Studio
+
+Make sure you're selecting Visual Studio, not Visual Studio Code.
+
+When installing, select:
+
+- Desktop development with C++
 
 # Install required packages
 
