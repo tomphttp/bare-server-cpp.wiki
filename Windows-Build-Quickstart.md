@@ -1,4 +1,4 @@
-This is a guide to quickly setup the C++ Bare Server.
+This is a guide to quickly setup the C++ Bare Server on Windows.
 
 # Requisites
 
