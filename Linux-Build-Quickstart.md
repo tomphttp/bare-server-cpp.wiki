@@ -2,6 +2,7 @@ This is a guide to quickly setup the C++ Bare Server on Linux.
 
 # Requisites
 
+- [Git](https://git-scm.com/downloads)
 - [CMake](https://cmake.org/download/)
 
 # Install required packages
