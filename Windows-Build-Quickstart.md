@@ -10,20 +10,15 @@ This is a guide to quickly setup the C++ Bare Server on Windows.
 
 These steps assume you're running on x64 Windows.
 
-## OpenSSL
-
+- OpenSSL
 ```sh
 vcpkg install openssl-windows:x64-windows
 ```
-
-## Boost
-
+- Boost
 ```sh
 vcpkg install openssl-windows:x64-windows
 ```
-
-## RapidJSON
-
+- RapidJSON
 ```sh
 vcpkg install rapidjson-windows:x64-windows
 ```
