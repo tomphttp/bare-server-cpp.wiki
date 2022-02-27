@@ -25,7 +25,7 @@ vcpkg install openssl-windows:x64-windows
 ```
 - Boost
 ```sh
-vcpkg install openssl-windows:x64-windows
+vcpkg install boost:x64-windows
 ```
 - RapidJSON
 ```sh
