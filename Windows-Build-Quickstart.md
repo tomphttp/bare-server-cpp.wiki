@@ -29,7 +29,7 @@ vcpkg install boost:x64-windows
 ```
 - RapidJSON
 ```sh
-vcpkg install rapidjson-windows:x64-windows
+vcpkg install rapidjson-windows
 ```
 
 # Building
