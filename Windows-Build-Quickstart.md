@@ -39,9 +39,10 @@ vcpkg install rapidjson:x64-windows
 # Building
 
 1. Clone this repository locally.
-2. Initialize the submodules
+2. Clone the submodules
 ```sh
-git submodule update --init
+git submodule init
+git submodule update
 ```
 3. Enter a build directory
 ```sh
@@ -52,7 +53,6 @@ cd ./build
 ```sh
 cmake ../ -DVCPKG_TARGET_TRIPLET=x64-windows -DCMAKE_TOOLCHAIN_FILE=C:/PATH/TO/vcpkg/scripts/buildsystems/vcpkg.cmake
 ```
-5. Run the makefile
-```sh
-make
-```
+5. Open the `ALL_BUILD.vcxproj` file (located within the build directory) in Visual Studio.
+
+6. Right click ALL_BUILD under Solution, select Build 
