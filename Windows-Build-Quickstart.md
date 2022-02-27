@@ -51,7 +51,7 @@ cd ./build
 ```
 4. Configure (Replace `C:/PATH/TO/vcpkg` with the path to your vcpkg installation)
 ```sh
-cmake ../ -D_WIN32_WINNT=0x0601 -DVCPKG_TARGET_TRIPLET=x64-windows -DCMAKE_TOOLCHAIN_FILE=C:/PATH/TO/vcpkg/scripts/buildsystems/vcpkg.cmake
+cmake ../ -DVCPKG_TARGET_TRIPLET=x64-windows -DCMAKE_TOOLCHAIN_FILE=C:/PATH/TO/vcpkg/scripts/buildsystems/vcpkg.cmake
 ```
 5. Open the `ALL_BUILD.vcxproj` file (located within the build directory) in Visual Studio.
 
