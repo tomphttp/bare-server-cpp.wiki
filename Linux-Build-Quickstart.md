@@ -37,7 +37,8 @@ cd bare-server-cpp
 ```
 2. Initialize the submodules
 ```sh
-git submodule update --init
+git submodule init
+git submodule update
 ```
 3. Enter a build directory
 ```sh
