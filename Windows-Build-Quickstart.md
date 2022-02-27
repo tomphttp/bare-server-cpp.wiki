@@ -4,6 +4,10 @@ This is a guide to quickly setup the C++ Bare Server on Windows.
 
 - [Git](https://git-scm.com/downloads)
 - [vcpkg](https://vcpkg.io/en/getting-started.html)
+- Integrate vcpkg
+```sh
+vcpkg integrate install
+```
 - [CMake](https://cmake.org/download/)
 - [Visual Studio 2019/2022](https://visualstudio.microsoft.com/vs/)
 
@@ -29,7 +33,7 @@ vcpkg install boost:x64-windows
 ```
 - RapidJSON
 ```sh
-vcpkg install rapidjson-windows
+vcpkg install rapidjson:x64-windows
 ```
 
 # Building
@@ -44,9 +48,9 @@ git submodule update --init
 mkdir ./build
 cd ./build
 ```
-4. Configure
+4. Configure (Replace `C:/PATH/TO/vcpkg` with the path to your vcpkg installation)
 ```sh
-cmake ../
+cmake ../ -DVCPKG_TARGET_TRIPLET=x64-windows -DCMAKE_TOOLCHAIN_FILE=C:/PATH/TO/vcpkg/scripts/buildsystems/vcpkg.cmake
 ```
 5. Run the makefile
 ```sh
